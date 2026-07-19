@@ -17,7 +17,7 @@ I build web applications and AI-powered tools, from frontend interfaces to backe
 
 **Frontend:** React, HTML, CSS
 
-**Backend:** Flask, Django, Node.js, PostgreSQL
+**Backend:** Flask, Django, Node.js, Next.js, PostgreSQL
 
 **AI/ML:** PyTorch, Vision Transformers (ViT), image classification
 
